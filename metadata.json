@@ -1,0 +1,8 @@
+{
+  "name": "ALL PRESET AM AZRYL",
+  "description": "Kumpulan katalog preset Alight Motion futuristik pilihan untuk edit video lebih cepat dengan link XML dan 5MB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

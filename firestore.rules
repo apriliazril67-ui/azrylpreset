@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Users Collection: Authentication & Profiles
+    match /users/{userId} {
+      allow read, write: if true;
+    }
+
+    // Presets Collection: AM Presets catalog (Full read/write synchronization)
+    match /presets/{presetId} {
+      allow read, write: if true;
+    }
+  }
+}
